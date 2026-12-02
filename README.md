@@ -20,7 +20,9 @@ focus:
   - REST APIs & Backend Development
   - Database Design
   - Distributed Systems
-practice: Data Structures & Algorithms
+practice:
+  - Data Structures & Algorithms
+  - Low-Level Design and System Design         
 currently_learning:
   - Spring Boot Microservices
   - System Design
@@ -44,18 +46,12 @@ interests:
 ### Languages
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Backend & Frameworks
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ### Databases & Infrastructure
 
@@ -69,16 +65,14 @@ interests:
 
 ### Tools
 
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🥇 BidVault — Real-Time Auction Platform
+### BidVault — Real-Time Auction Platform
 
 A real-time auction application designed to handle concurrent bidding and reliable bid processing.
 
@@ -94,7 +88,7 @@ A real-time auction application designed to handle concurrent bidding and reliab
 
 ---
 
-### 🥈 Sodak EduTech — Learning Management System
+### Sodak EduTech — Learning Management System
 
 Backend development of an LMS platform during my Backend Developer Internship.
 
@@ -109,7 +103,7 @@ Backend development of an LMS platform during my Backend Developer Internship.
 
 ---
 
-### 🥉 Judge0 Coding Platform
+### Judge0 Coding Platform
 
 An online coding platform designed to execute and evaluate programming submissions.
 
@@ -135,7 +129,7 @@ An online coding platform designed to execute and evaluate programming submissio
 
 ---
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <div align="center">
 
@@ -149,7 +143,7 @@ An online coding platform designed to execute and evaluate programming submissio
 
 ---
 
-## 💻 Coding Profiles
+##  Coding Profiles
 
 <div align="center">
 
@@ -163,18 +157,17 @@ An online coding platform designed to execute and evaluate programming submissio
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
-- Advanced Java and Spring Boot.
+- Core Java and Spring Boot.
 - Microservices architecture.
 - Low-Level Design and System Design.
-- DevSecOps and CI/CD.
 - Distributed systems and caching.
 - Data Structures and Algorithms.
 
 ---
 
-## 🤝 Open to Collaborate
+##  Open to Collaborate
 
 I'm interested in collaborating on:
 
@@ -186,7 +179,7 @@ I'm interested in collaborating on:
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 <div align="center">
 
@@ -202,7 +195,7 @@ I'm interested in collaborating on:
 
 <div align="center">
 
-### 💭 Developer Philosophy
+### Developer Philosophy
 
 **"Build. Break. Learn. Improve. Repeat."**
 
