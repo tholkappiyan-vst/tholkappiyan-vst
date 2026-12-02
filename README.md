@@ -16,20 +16,15 @@ name: Tholkappiyan V
 role: Information Technology Student | Java Backend Developer
 location: Chennai, India
 focus:
-  - Java & Spring Boot
-  - REST APIs & Backend Development
-  - Database Design
-  - Distributed Systems
+  - Core Java
+  - Oops
+  - Low Level Design
+  - Designing and Architecture
 practice:
   - Data Structures & Algorithms
   - Low-Level Design and System Design         
-currently_learning:
-  - Spring Boot Microservices
-  - System Design
-  - DevSecOps
 interests:
-  - Open Source
-  - Competitive Programming
+  - AI 
   - Software Engineering
 ```
 
