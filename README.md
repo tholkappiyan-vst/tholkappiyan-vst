@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=200&section=header&text=Hey,%20I'm%20Tholkappiyan&fontSize=45&fontColor=58A6FF&animation=fadeIn&fontAlignY=35&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20DSA&descAlignY=55&descSize=18&descColor=8B949E" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=200&section=header&text=Hey,%20I'm%20Tholkappiyan&fontSize=45&fontColor=58A6FF&animation=fadeIn&fontAlignY=35&desc=Java%20Backend%20Developer%20%7C%20Low%20Level%Design%20%7C%20DSA&descAlignY=55&descSize=18&descColor=8B949E" width="100%"/>
 
 ### Building Backend Systems | Solving Problems | Learning Every Day
 
